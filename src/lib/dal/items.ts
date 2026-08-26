@@ -2,14 +2,14 @@ import "server-only";
 
 export type Session = { userId: string };
 
-// TODO: replace with a real session lookup once the auth module (registry step 12) is pulled in.
+// TODO: replace with a real session lookup after installing @boilerplate/better-auth.
 async function getSession(): Promise<Session> {
   return { userId: "demo-user" };
 }
 
 export type Item = { id: string; ownerId: string; title: string };
 
-// TODO: replace with a real query once the db module (registry step 13, Drizzle) is pulled in.
+// TODO: replace with a real query after installing @boilerplate/drizzle.
 const MOCK_ITEMS: Item[] = [
   { id: "1", ownerId: "demo-user", title: "First item" },
   { id: "2", ownerId: "someone-else", title: "Not yours" },
